@@ -2,14 +2,14 @@
 
 This generator output is a candidate packet input only. The writer owns manifest, heartbeat, Validator output, READY, and bridge files.
 
-- plan_id: `xauusd-20261202-020544Z`
-- sequence_no: `202612020200`
-- created_at_utc: `2026-12-02T02:05:44Z`
-- valid_until_utc: `2026-12-02T03:05:44Z`
+- plan_id: `xauusd-20261202-020729Z`
+- sequence_no: `202612020205`
+- created_at_utc: `2026-12-02T02:07:29Z`
+- valid_until_utc: `2026-12-02T02:27:29Z`
 - action_mode: `demo_trade`
 - validator_result: `accepted_for_demo_trade`
-- selected_scenario_id: `B`
-- current_mid: `3581.4`
+- selected_scenario_id: `A`
+- current_mid: `3580.12`
 - session: `asia`
 
 ## Pre-Live Strategy Safety
@@ -49,9 +49,9 @@ This generator output is a candidate packet input only. The writer owns manifest
 
 ## Selected Trade Geometry
 
-- entry_zone: `3614.16 - 3623.52`
-- expected_fill_price: `3618.84`
-- stop_loss: `3634.75`
-- tp1/tp2/tp3: `3595.44 / 3581.4 / 3568.92`
+- entry_zone: `3587.64 - 3595.44`
+- expected_fill_price: `3591.54`
+- stop_loss: `3605.8`
+- tp1/tp2/tp3: `3575.16 / 3568.92 / 3561.9`
 
 MT5 must not parse this Markdown file as a trading instruction.
