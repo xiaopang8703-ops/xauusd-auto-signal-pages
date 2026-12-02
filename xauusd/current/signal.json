@@ -77,14 +77,6 @@
       "M5": {
         "closed_bars": [
           {
-            "close": 3605.94,
-            "high": 3607.47,
-            "low": 3604.06,
-            "open": 3605.28,
-            "tick_volume": 1417,
-            "time_utc": "2026-12-02T07:10:00Z"
-          },
-          {
             "close": 3609.31,
             "high": 3609.31,
             "low": 3604.72,
@@ -171,14 +163,22 @@
             "open": 3612.83,
             "tick_volume": 2422,
             "time_utc": "2026-12-02T08:05:00Z"
+          },
+          {
+            "close": 3617.16,
+            "high": 3618.25,
+            "low": 3615.22,
+            "open": 3617.19,
+            "tick_volume": 1920,
+            "time_utc": "2026-12-02T08:10:00Z"
           }
         ],
-        "last_closed_bar_time_utc": "2026-12-02T08:05:00Z"
+        "last_closed_bar_time_utc": "2026-12-02T08:10:00Z"
       }
     },
     "used_for_confirmation": true
   },
-  "broker_server_time_snapshot": "2026-12-02T08:08:14Z",
+  "broker_server_time_snapshot": "2026-12-02T08:14:29Z",
   "confirmation_evidence": [
     {
       "breakout_bar_time_utc": null,
@@ -228,11 +228,11 @@
     },
     {
       "breakout_bar_time_utc": null,
-      "confirmation_bar_time_utc": "2026-12-02T08:05:00Z",
-      "confirmation_close": 3617.19,
+      "confirmation_bar_time_utc": "2026-12-02T08:10:00Z",
+      "confirmation_close": 3617.16,
       "entry_zone_touched": false,
       "evidence_bar_ids": [
-        "M5:2026-12-02T08:05:00Z"
+        "M5:2026-12-02T08:10:00Z"
       ],
       "evidence_timeframe": "M5",
       "reclaim_bar_time_utc": null,
@@ -258,7 +258,7 @@
       "touch_bar_time_utc": "2026-12-02T07:45:00Z"
     }
   ],
-  "created_at_utc": "2026-12-02T08:08:14Z",
+  "created_at_utc": "2026-12-02T08:14:29Z",
   "daily_session_definition": {
     "broker_timezone": "Etc/GMT-3",
     "dst_adjusted": true,
@@ -308,7 +308,7 @@
     "atr_h1_14": 14.739286,
     "atr_m15_20": 8.397,
     "atr_m15_20_baseline": 8.397,
-    "current_ask": 3615.73,
+    "current_ask": 3615.72,
     "current_bid": 3615.64,
     "current_mid": 3615.68,
     "daily_high": 3619.71,
@@ -325,7 +325,7 @@
     "s3": 3475.15,
     "session": "london",
     "session_quality_score": 0.8,
-    "snapshot_time_utc": "2026-12-02T08:08:14Z",
+    "snapshot_time_utc": "2026-12-02T08:14:29Z",
     "symbol": "XAUUSD"
   },
   "news_filter_status": {
@@ -340,7 +340,7 @@
     },
     "news_blackout_enabled": true
   },
-  "plan_id": "xauusd-20261202-080814Z",
+  "plan_id": "xauusd-20261202-081429Z",
   "post_tp1_management": {
     "enabled": true,
     "move_remaining_sl_to": "entry",
@@ -402,17 +402,17 @@
     "max_allowed_deviation_usd": 5.0,
     "max_allowed_spread": 3.0,
     "mid_deviation_usd": 0.0,
-    "mt5_ask": 3615.73,
+    "mt5_ask": 3615.72,
     "mt5_bid": 3615.64,
     "mt5_mid": 3615.68,
     "mt5_symbol": "XAUUSD",
     "mt5_tick_age_seconds": 1,
-    "public_ask": 3615.73,
+    "public_ask": 3615.72,
     "public_bid": 3615.64,
     "public_mid": 3615.68,
     "public_quote_age_seconds": 30,
     "public_source": "MT5",
-    "spread_at_generation": 0.09,
+    "spread_at_generation": 0.08,
     "validation_result": "PASS"
   },
   "risk_calc_details": {
@@ -559,7 +559,7 @@
   ],
   "schema_min_ea_version": "0.3.0",
   "schema_version": "1.2",
-  "sequence_no": 202612020805,
+  "sequence_no": 202612020810,
   "session_filter_status": {
     "dst_transition_risk": false,
     "market_open_confirmed": true,
@@ -575,7 +575,7 @@
     "public_quote_age_seconds": 30,
     "quote_source": "MT5",
     "source_errors": [],
-    "source_snapshot_id": "mt5-src-20261202-080814Z",
+    "source_snapshot_id": "mt5-src-20261202-081429Z",
     "technical_source": "MT5_LOCAL_BARS"
   },
   "symbol": "XAUUSD",
@@ -854,10 +854,10 @@
     "heartbeat_required": true,
     "manifest_required": true,
     "max_transport_latency_seconds": 30,
-    "write_completed_at_utc": "2026-12-02T08:08:14Z",
+    "write_completed_at_utc": "2026-12-02T08:14:29Z",
     "writer_host": "fixture-generator"
   },
-  "valid_until_utc": "2026-12-02T08:23:14Z",
+  "valid_until_utc": "2026-12-02T08:29:29Z",
   "validator_result": "accepted_for_alert_only",
   "validator_version": "xau-validator-0.1.0"
 }
