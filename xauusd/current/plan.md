@@ -2,15 +2,15 @@
 
 This generator output is a candidate packet input only. The writer owns manifest, heartbeat, Validator output, READY, and bridge files.
 
-- plan_id: `xauusd-20261210-115806Z`
-- sequence_no: `202612101155`
-- created_at_utc: `2026-12-10T11:58:06Z`
-- valid_until_utc: `2026-12-10T12:18:06Z`
+- plan_id: `xauusd-20261210-120921Z`
+- sequence_no: `202612101200`
+- created_at_utc: `2026-12-10T12:09:21Z`
+- valid_until_utc: `2026-12-10T13:09:21Z`
 - action_mode: `demo_trade`
 - validator_result: `accepted_for_demo_trade`
-- selected_scenario_id: `A`
-- current_mid: `3779.98`
-- session: `london`
+- selected_scenario_id: `B`
+- current_mid: `3777.57`
+- session: `new_york_open`
 
 ## Pre-Live Strategy Safety
 
@@ -24,7 +24,7 @@ This generator output is a candidate packet input only. The writer owns manifest
 ### Public Source Confluence
 
 - enabled: `True`
-- technical_direction: `sell` confidence=`0.4`
+- technical_direction: `neutral` confidence=`0.1`
 - rsi_state: `neutral` overextension_risk=`none`
 - news_alignment: `neutral_or_mixed`
 - ABCDE level-map source: `mt5_intraday_adaptive_level_map`
@@ -32,11 +32,11 @@ This generator output is a candidate packet input only. The writer owns manifest
 
 ## Scenario Ranking
 
-- A: pullback_reject sell enabled=True total=0.76376
-- B: pullback_reject sell enabled=True total=0.761458
-- C: breakout_retest_fail sell enabled=True total=0.585136
-- D: sweep_and_reclaim buy enabled=True total=0.375443
-- E: breakout_retest_fail buy enabled=True total=0.635263
+- A: pullback_reject sell enabled=True total=0.763357
+- B: pullback_reject sell enabled=True total=0.751494
+- C: breakout_retest_fail sell enabled=True total=0.575163
+- D: sweep_and_reclaim buy enabled=True total=0.415363
+- E: breakout_retest_fail buy enabled=True total=0.675
 
 ## ABCDE Execution Contract
 
@@ -49,9 +49,9 @@ This generator output is a candidate packet input only. The writer owns manifest
 
 ## Selected Trade Geometry
 
-- entry_zone: `3777.63 - 3792.04`
-- expected_fill_price: `3784.84`
-- stop_loss: `3810.32`
-- tp1/tp2/tp3: `3754.59 / 3743.06 / 3730.1`
+- entry_zone: `3818.94 - 3830.76`
+- expected_fill_price: `3824.85`
+- stop_loss: `3844.94`
+- tp1/tp2/tp3: `3795.3 / 3777.57 / 3761.81`
 
 MT5 must not parse this Markdown file as a trading instruction.
