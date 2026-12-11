@@ -2,14 +2,14 @@
 
 This generator output is a candidate packet input only. The writer owns manifest, heartbeat, Validator output, READY, and bridge files.
 
-- plan_id: `xauusd-20261211-002436Z`
-- sequence_no: `202612110020`
-- created_at_utc: `2026-12-11T00:24:36Z`
-- valid_until_utc: `2026-12-11T00:44:36Z`
+- plan_id: `xauusd-20261211-004036Z`
+- sequence_no: `202612110040`
+- created_at_utc: `2026-12-11T00:40:36Z`
+- valid_until_utc: `2026-12-11T01:00:36Z`
 - action_mode: `demo_trade`
 - validator_result: `accepted_for_demo_trade`
 - selected_scenario_id: `A`
-- current_mid: `3660.9`
+- current_mid: `3660.99`
 - session: `asia`
 
 ## Pre-Live Strategy Safety
@@ -33,10 +33,10 @@ This generator output is a candidate packet input only. The writer owns manifest
 ## Scenario Ranking
 
 - A: pullback_reject sell enabled=True total=0.698275
-- B: pullback_reject sell enabled=True total=0.758909
-- C: breakout_retest_fail sell enabled=True total=0.50766
-- D: sweep_and_reclaim buy enabled=True total=0.328105
-- E: breakout_retest_fail buy enabled=True total=0.662422
+- B: pullback_reject sell enabled=True total=0.759129
+- C: breakout_retest_fail sell enabled=True total=0.507363
+- D: sweep_and_reclaim buy enabled=True total=0.327934
+- E: breakout_retest_fail buy enabled=True total=0.662458
 
 ## ABCDE Execution Contract
 
