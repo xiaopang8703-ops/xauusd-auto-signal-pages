@@ -1,6 +1,6 @@
 {
-  "action_mode": "demo_trade",
-  "auto_trading_allowed": true,
+  "action_mode": "alert_only",
+  "auto_trading_allowed": false,
   "bar_evidence": {
     "bid_ask_source": "MT5",
     "source": "mt5_local_closed_bars",
@@ -178,7 +178,7 @@
     },
     "used_for_confirmation": true
   },
-  "broker_server_time_snapshot": "2026-12-14T00:40:07Z",
+  "broker_server_time_snapshot": "2026-12-14T00:41:52Z",
   "confirmation_evidence": [
     {
       "breakout_bar_time_utc": null,
@@ -256,7 +256,7 @@
       "touch_bar_time_utc": null
     }
   ],
-  "created_at_utc": "2026-12-14T00:40:07Z",
+  "created_at_utc": "2026-12-14T00:41:52Z",
   "daily_session_definition": {
     "broker_timezone": "Etc/GMT-3",
     "dst_adjusted": true,
@@ -306,8 +306,8 @@
     "atr_h1_14": 16.475,
     "atr_m15_20": 6.6445,
     "atr_m15_20_baseline": 6.6445,
-    "current_ask": 3734.41,
-    "current_bid": 3734.32,
+    "current_ask": 3734.4,
+    "current_bid": 3734.31,
     "current_mid": 3734.36,
     "daily_high": 3747.71,
     "daily_low": 3732.11,
@@ -323,7 +323,7 @@
     "s3": 3716.06,
     "session": "asia",
     "session_quality_score": 0.55,
-    "snapshot_time_utc": "2026-12-14T00:40:07Z",
+    "snapshot_time_utc": "2026-12-14T00:41:52Z",
     "symbol": "XAUUSD"
   },
   "news_filter_status": {
@@ -338,7 +338,7 @@
     },
     "news_blackout_enabled": true
   },
-  "plan_id": "xauusd-20261214-004007Z",
+  "plan_id": "xauusd-20261214-004152Z",
   "post_tp1_management": {
     "enabled": true,
     "move_remaining_sl_to": "entry",
@@ -413,13 +413,13 @@
     "max_allowed_deviation_usd": 5.0,
     "max_allowed_spread": 3.0,
     "mid_deviation_usd": 0.0,
-    "mt5_ask": 3734.41,
-    "mt5_bid": 3734.32,
+    "mt5_ask": 3734.4,
+    "mt5_bid": 3734.31,
     "mt5_mid": 3734.36,
     "mt5_symbol": "XAUUSD",
     "mt5_tick_age_seconds": 1,
-    "public_ask": 3734.41,
-    "public_bid": 3734.32,
+    "public_ask": 3734.4,
+    "public_bid": 3734.31,
     "public_mid": 3734.36,
     "public_quote_age_seconds": 30,
     "public_source": "MT5",
@@ -518,7 +518,7 @@
   },
   "scenarios": [
     {
-      "action_mode": "draw_only",
+      "action_mode": "alert_only",
       "auto_trading_allowed": false,
       "direction": "buy",
       "enabled": true,
@@ -528,7 +528,7 @@
       "type": "pullback_reject"
     },
     {
-      "action_mode": "draw_only",
+      "action_mode": "alert_only",
       "auto_trading_allowed": false,
       "direction": "buy",
       "enabled": true,
@@ -538,8 +538,8 @@
       "type": "pullback_reject"
     },
     {
-      "action_mode": "demo_trade",
-      "auto_trading_allowed": true,
+      "action_mode": "alert_only",
+      "auto_trading_allowed": false,
       "direction": "buy",
       "enabled": true,
       "id": "C",
@@ -548,7 +548,7 @@
       "type": "breakout_retest_fail"
     },
     {
-      "action_mode": "draw_only",
+      "action_mode": "alert_only",
       "auto_trading_allowed": false,
       "direction": "sell",
       "enabled": true,
@@ -558,7 +558,7 @@
       "type": "sweep_and_reclaim"
     },
     {
-      "action_mode": "draw_only",
+      "action_mode": "alert_only",
       "auto_trading_allowed": false,
       "direction": "sell",
       "enabled": true,
@@ -570,7 +570,7 @@
   ],
   "schema_min_ea_version": "0.3.0",
   "schema_version": "1.2",
-  "sequence_no": 202612140000,
+  "sequence_no": 202612140040,
   "session_filter_status": {
     "dst_transition_risk": false,
     "market_open_confirmed": true,
@@ -586,7 +586,7 @@
     "public_quote_age_seconds": 30,
     "quote_source": "MT5",
     "source_errors": [],
-    "source_snapshot_id": "mt5-src-20261214-004007Z",
+    "source_snapshot_id": "mt5-src-20261214-004152Z",
     "technical_source": "MT5_LOCAL_BARS"
   },
   "symbol": "XAUUSD",
@@ -865,10 +865,10 @@
     "heartbeat_required": true,
     "manifest_required": true,
     "max_transport_latency_seconds": 30,
-    "write_completed_at_utc": "2026-12-14T00:40:07Z",
+    "write_completed_at_utc": "2026-12-14T00:41:52Z",
     "writer_host": "fixture-generator"
   },
-  "valid_until_utc": "2026-12-14T01:40:07Z",
-  "validator_result": "accepted_for_demo_trade",
+  "valid_until_utc": "2026-12-14T01:01:52Z",
+  "validator_result": "accepted_for_alert_only",
   "validator_version": "xau-validator-0.1.0"
 }
