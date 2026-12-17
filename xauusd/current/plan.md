@@ -2,10 +2,10 @@
 
 This generator output is a candidate packet input only. The writer owns manifest, heartbeat, Validator output, READY, and bridge files.
 
-- plan_id: `xauusd-20261217-221741Z`
-- sequence_no: `202612172215`
-- created_at_utc: `2026-12-17T22:17:41Z`
-- valid_until_utc: `2026-12-17T22:32:41Z`
+- plan_id: `xauusd-20261217-222341Z`
+- sequence_no: `202612172220`
+- created_at_utc: `2026-12-17T22:23:41Z`
+- valid_until_utc: `2026-12-17T22:38:41Z`
 - action_mode: `alert_only`
 - validator_result: `accepted_for_alert_only`
 - selected_scenario_id: `E`
