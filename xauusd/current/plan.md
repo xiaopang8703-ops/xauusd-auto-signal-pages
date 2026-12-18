@@ -2,14 +2,14 @@
 
 This generator output is a candidate packet input only. The writer owns manifest, heartbeat, Validator output, READY, and bridge files.
 
-- plan_id: `xauusd-20261218-125741Z`
-- sequence_no: `202612181255`
-- created_at_utc: `2026-12-18T12:57:41Z`
-- valid_until_utc: `2026-12-18T13:17:41Z`
+- plan_id: `xauusd-20261218-130941Z`
+- sequence_no: `202612181300`
+- created_at_utc: `2026-12-18T13:09:41Z`
+- valid_until_utc: `2026-12-18T14:09:41Z`
 - action_mode: `demo_trade`
 - validator_result: `accepted_for_demo_trade`
 - selected_scenario_id: `A`
-- current_mid: `3656.19`
+- current_mid: `3653.06`
 - session: `new_york_open`
 
 ## Pre-Live Strategy Safety
@@ -24,7 +24,7 @@ This generator output is a candidate packet input only. The writer owns manifest
 ### Public Source Confluence
 
 - enabled: `True`
-- technical_direction: `sell` confidence=`1.0`
+- technical_direction: `sell` confidence=`0.8`
 - rsi_state: `neutral` overextension_risk=`none`
 - news_alignment: `neutral_or_mixed`
 - ABCDE level-map source: `mt5_intraday_adaptive_level_map`
@@ -33,10 +33,10 @@ This generator output is a candidate packet input only. The writer owns manifest
 ## Scenario Ranking
 
 - A: pullback_reject sell enabled=True total=0.753044
-- B: pullback_reject sell enabled=True total=0.788738
-- C: breakout_retest_fail sell enabled=True total=0.611972
-- D: sweep_and_reclaim buy enabled=True total=0.3282
-- E: breakout_retest_fail buy enabled=True total=0.587915
+- B: pullback_reject sell enabled=True total=0.78164
+- C: breakout_retest_fail sell enabled=True total=0.604825
+- D: sweep_and_reclaim buy enabled=True total=0.345514
+- E: breakout_retest_fail buy enabled=True total=0.605376
 
 ## ABCDE Execution Contract
 
