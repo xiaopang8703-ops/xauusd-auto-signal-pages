@@ -2,15 +2,15 @@
 
 This generator output is a candidate packet input only. The writer owns manifest, heartbeat, Validator output, READY, and bridge files.
 
-- plan_id: `xauusd-20261217-235841Z`
-- sequence_no: `202612172355`
-- created_at_utc: `2026-12-17T23:58:41Z`
-- valid_until_utc: `2026-12-18T00:18:41Z`
+- plan_id: `xauusd-20261218-000941Z`
+- sequence_no: `202612180000`
+- created_at_utc: `2026-12-18T00:09:41Z`
+- valid_until_utc: `2026-12-18T01:09:41Z`
 - action_mode: `demo_trade`
 - validator_result: `accepted_for_demo_trade`
-- selected_scenario_id: `A`
-- current_mid: `3690.69`
-- session: `unknown`
+- selected_scenario_id: `B`
+- current_mid: `3692.12`
+- session: `asia`
 
 ## Pre-Live Strategy Safety
 
@@ -32,11 +32,11 @@ This generator output is a candidate packet input only. The writer owns manifest
 
 ## Scenario Ranking
 
-- A: pullback_reject sell enabled=True total=0.599078
-- B: pullback_reject sell enabled=True total=0.70667
-- C: breakout_retest_fail sell enabled=True total=0.529919
-- D: sweep_and_reclaim buy enabled=True total=0.370562
-- E: breakout_retest_fail buy enabled=True total=0.629829
+- A: pullback_reject sell enabled=True total=0.724937
+- B: pullback_reject sell enabled=True total=0.721689
+- C: breakout_retest_fail sell enabled=True total=0.544957
+- D: sweep_and_reclaim buy enabled=True total=0.385463
+- E: breakout_retest_fail buy enabled=True total=0.645359
 
 ## ABCDE Execution Contract
 
@@ -49,9 +49,9 @@ This generator output is a candidate packet input only. The writer owns manifest
 
 ## Selected Trade Geometry
 
-- entry_zone: `3698.8 - 3705.82`
-- expected_fill_price: `3702.31`
-- stop_loss: `3715.25`
-- tp1/tp2/tp3: `3687.56 / 3681.94 / 3675.62`
+- entry_zone: `3720.0 - 3727.97`
+- expected_fill_price: `3723.99`
+- stop_loss: `3737.53`
+- tp1/tp2/tp3: `3704.06 / 3692.12 / 3681.5`
 
 MT5 must not parse this Markdown file as a trading instruction.
