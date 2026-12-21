@@ -2,14 +2,14 @@
 
 This generator output is a candidate packet input only. The writer owns manifest, heartbeat, Validator output, READY, and bridge files.
 
-- plan_id: `xauusd-20261221-180612Z`
-- sequence_no: `202612211800`
-- created_at_utc: `2026-12-21T18:06:12Z`
-- valid_until_utc: `2026-12-21T19:06:12Z`
+- plan_id: `xauusd-20261221-180742Z`
+- sequence_no: `202612211805`
+- created_at_utc: `2026-12-21T18:07:42Z`
+- valid_until_utc: `2026-12-21T18:27:42Z`
 - action_mode: `demo_trade`
 - validator_result: `accepted_for_demo_trade`
 - selected_scenario_id: `A`
-- current_mid: `3619.06`
+- current_mid: `3617.89`
 - session: `late_new_york`
 
 ## Pre-Live Strategy Safety
