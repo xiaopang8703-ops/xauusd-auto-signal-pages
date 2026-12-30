@@ -2,14 +2,14 @@
 
 This generator output is a candidate packet input only. The writer owns manifest, heartbeat, Validator output, READY, and bridge files.
 
-- plan_id: `xauusd-20261230-144101Z`
-- sequence_no: `202612301440`
-- created_at_utc: `2026-12-30T14:41:01Z`
-- valid_until_utc: `2026-12-30T15:01:01Z`
-- action_mode: `demo_trade`
-- validator_result: `accepted_for_demo_trade`
-- selected_scenario_id: `A`
-- current_mid: `3549.49`
+- plan_id: `xauusd-20261230-151346Z`
+- sequence_no: `202612301510`
+- created_at_utc: `2026-12-30T15:13:46Z`
+- valid_until_utc: `2026-12-30T15:28:46Z`
+- action_mode: `alert_only`
+- validator_result: `accepted_for_alert_only`
+- selected_scenario_id: `C`
+- current_mid: `3550.21`
 - session: `new_york_open`
 
 ## Pre-Live Strategy Safety
@@ -23,20 +23,20 @@ This generator output is a candidate packet input only. The writer owns manifest
 
 ### Public Source Confluence
 
-- enabled: `True`
-- technical_direction: `sell` confidence=`0.8`
-- rsi_state: `neutral` overextension_risk=`none`
+- enabled: `False`
+- technical_direction: `unknown` confidence=`0.0`
+- rsi_state: `unknown` overextension_risk=`none`
 - news_alignment: `neutral_or_mixed`
 - ABCDE level-map source: `mt5_intraday_adaptive_level_map`
 - score effect: emits generator-owned `scenario_adjustments`; Validator recomputes scores from emitted `public_confluence_status`; Package4 gates are unchanged.
 
 ## Scenario Ranking
 
-- A: pullback_reject sell enabled=True total=0.740149
-- B: pullback_reject sell enabled=True total=0.781479
-- C: breakout_retest_fail sell enabled=True total=0.679771
-- D: sweep_and_reclaim buy enabled=True total=0.420619
-- E: breakout_retest_fail buy enabled=True total=0.605
+- A: pullback_reject buy enabled=True total=0.634109
+- B: pullback_reject buy enabled=True total=0.685454
+- C: breakout_retest_fail buy enabled=True total=0.712646
+- D: sweep_and_reclaim sell enabled=True total=0.4875
+- E: breakout_retest_fail sell enabled=True total=0.787318
 
 ## ABCDE Execution Contract
 
@@ -49,9 +49,9 @@ This generator output is a candidate packet input only. The writer owns manifest
 
 ## Selected Trade Geometry
 
-- entry_zone: `3539.79 - 3544.81`
-- expected_fill_price: `3542.3`
-- stop_loss: `3551.83`
-- tp1/tp2/tp3: `3531.77 / 3527.75 / 3523.24`
+- entry_zone: `3559.82 - 3566.69`
+- expected_fill_price: `3563.26`
+- stop_loss: `3553.64`
+- tp1/tp2/tp3: `3580.43 / 3597.6 / 3614.78`
 
 MT5 must not parse this Markdown file as a trading instruction.
