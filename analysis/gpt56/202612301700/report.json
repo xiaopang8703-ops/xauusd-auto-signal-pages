@@ -1,0 +1,388 @@
+{
+  "status": "analysis_completed",
+  "authority": "none",
+  "model": "gpt-6.3-astra",
+  "completed_at_utc": "2026-12-30T17:04:30.068638+00:00",
+  "prompt_sha256": "sha256:75130180ce20abe10e67ac17b499c817459a2ebd737c0b88d1208d29ffa21606",
+  "implementation_sha256": {
+    "run_gpt56_hourly_analysis.py": "sha256:629df7aeada33bea5318e457a6aa6e8ca8b783c8995ff01943032a38506b9b93",
+    "run_gpt56_shadow_child.py": "sha256:76c3e5721ce3a919e90bada016c8301f2f87ad3f068bbb00ff17a97a9f6b37a3",
+    "build_gpt56_hourly_support_prompt.py": "sha256:366306c4d381a14c6308ab93d3026eb8b60fda6f6b81249c6175cf018c4bed10",
+    "read_astra_market.py": "sha256:637d0a8730b0df4ea5f36901af4b2928d206bb248f678e7670bf71437196e50e",
+    "astra_market_prompt.py": "sha256:ca2acb65f8e98868247d07cbb41f43730c24e6b82244c867a29070da1943cf8d"
+  },
+  "reasoning_effort": "medium",
+  "framework": "xauusd-independent-market-research-v2",
+  "framework_sha256": "sha256:b5d3e625153277669f65bed4e421333123d60c461a98189498a329e641e8bb5c",
+  "market_identity": {
+    "sequence_no": "202612301700",
+    "source": "mt5_native_exports",
+    "as_of_utc": "2026-12-30T17:04:01+00:00",
+    "exported_at_utc": "2026-12-30T17:04:01+00:00",
+    "bar_sha256": {
+      "m5": "3e88591dc8bd2ec71bbabe9d1abd9126feb1f2c23dc76d36aabde36177a67c13",
+      "m15": "cb4053930355471d09ee3b440b77e443fc77a0b10ea89340fd036674e088cd2b",
+      "h1": "e93f492b8a79730ead9052fc5fd84cd9179f366a9cc03c735ae1ceb2fc74f2dd",
+      "h4": "c17d18b18680e7b9cf4a0e08349f7feb05e41babe5ce2d0d3e71a4790bef7a9d"
+    }
+  },
+  "market_evidence_sha256": "sha256:3bfe279f56de2ae4a62654844fc50ab8f0b1799c3234b2c8b2a17ed3bea76cd6",
+  "input_snapshot_time_utc": "2026-12-30T17:04:01+00:00",
+  "mt5_execution_anchor": {
+    "daily_open": 3540.98,
+    "daily_high": 3572.84,
+    "daily_low": 3519.77,
+    "prev_close": 3540.98,
+    "pivot_classic": 3567.53,
+    "r1": 3597.63,
+    "s1": 3510.89,
+    "r2": 3654.27,
+    "s2": 3480.79,
+    "r3": 3684.37,
+    "s3": 3424.15,
+    "current_bid": 3517.62,
+    "current_ask": 3517.7,
+    "current_mid": 3517.66,
+    "atr_m15_20": 8.0765,
+    "atr_h1_14": 12.843571,
+    "map_orientation": "sell"
+  },
+  "child": {
+    "attempted": true,
+    "exit_code": 0,
+    "output_nonempty": true,
+    "elapsed_ms": 15050
+  },
+  "child_command_sha256": "854fc83c2f4bc16d3e27ece65a7060c1a3ac19374c9c826ab4e35d055c179cf9",
+  "raw_model_output": "{\n  \"best_plan_to_track\": \"A\",\n  \"shadow_direction\": \"sell\",\n  \"executable_now\": \"wait\",\n  \"would_veto_now\": false,\n  \"market_regime\": \"H4偏空，H1反弹失败后续跌，M15破低且短线超伸\",\n  \"overextension_risk\": \"high\",\n  \"breakout_quality\": \"unconfirmed\",\n  \"public_source_coverage\": \"external_macro_only\",\n  \"ranking\": [\"A\", \"B\", \"C\", \"D\", \"E\"],\n  \"decisive_reasons\": [\n    \"H4自3624.18回落，反弹至3572.84后再次走弱；H1从3558.81回落至3519.77，支持顺势回抽空头方案。\",\n    \"A已获M15收盘拒绝确认，首目标盈亏比约1.15，但当前距离10.54超过上限4.04，维持跟踪并等待新的有效机会。\",\n    \"MT5中价3517.66已低于最近收盘低点3519.77，距S1仅6.77美元，不足一个M15 ATR；C尚未完成3497.47下破及回测，追空风险高。\",\n    \"公开技术摘要偏空，但指标周期未核实，美元及美债收益率缺失；19:00 UTC美联储会议纪要存在事件风险，D、E均缺乏有效反转确认。\"\n  ]\n}\n",
+  "decision": {
+    "best_plan_to_track": "A",
+    "shadow_direction": "sell",
+    "executable_now": "wait",
+    "would_veto_now": false,
+    "market_regime": "H4偏空，H1反弹失败后续跌，M15破低且短线超伸",
+    "overextension_risk": "high",
+    "breakout_quality": "unconfirmed",
+    "public_source_coverage": "external_macro_only",
+    "ranking": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "decisive_reasons": [
+      "H4自3624.18回落，反弹至3572.84后再次走弱；H1从3558.81回落至3519.77，支持顺势回抽空头方案。",
+      "A已获M15收盘拒绝确认，首目标盈亏比约1.15，但当前距离10.54超过上限4.04，维持跟踪并等待新的有效机会。",
+      "MT5中价3517.66已低于最近收盘低点3519.77，距S1仅6.77美元，不足一个M15 ATR；C尚未完成3497.47下破及回测，追空风险高。",
+      "公开技术摘要偏空，但指标周期未核实，美元及美债收益率缺失；19:00 UTC美联储会议纪要存在事件风险，D、E均缺乏有效反转确认。"
+    ]
+  },
+  "deterministic": null,
+  "direction_conflict": null,
+  "comparison_status": "not_available",
+  "fixed_scenarios": [
+    {
+      "scenario_id": "A",
+      "direction": "sell",
+      "entry_zone": {
+        "low": 3524.12,
+        "high": 3532.2
+      },
+      "confirmation": {
+        "rule_id": "PULLBACK_FAIL_REJECT",
+        "timeframe": "M15",
+        "confirm_with_closed_bar_only": true,
+        "confirm_close_beyond_level": 3528.16,
+        "reclaim_level": 3528.16,
+        "must_touch_entry_zone_before_confirmation": true,
+        "zone_touch_method": "high_low_touch",
+        "max_closes_beyond_zone": 0,
+        "max_bars_after_zone_touch": 4,
+        "max_entry_distance_from_confirm": 4.04,
+        "max_distance": 4.04
+      },
+      "entry_execution": {
+        "expected_fill_price": 3528.16
+      },
+      "stop_loss": 3542.89,
+      "take_profits": [
+        3511.2,
+        3504.74,
+        3497.47
+      ],
+      "runtime": {
+        "scenario_id": "A",
+        "evidence_timeframe": "M15",
+        "entry_zone_touched": true,
+        "structure_stage": "CONFIRMED",
+        "confirmation_bar_time_utc": "2026-12-30T17:00:00Z",
+        "confirmation_close": 3519.77,
+        "touch_bar_time_utc": "2026-12-30T17:00:00Z",
+        "breakout_bar_time_utc": null,
+        "retest_bar_time_utc": null,
+        "reclaim_bar_time_utc": null,
+        "evidence_bar_ids": [
+          "M15:2026-12-30T17:00:00Z"
+        ],
+        "state": "MISSED_ENTRY_DISTANCE",
+        "distance": 10.54,
+        "within_max_distance": false,
+        "max_distance": 4.04
+      }
+    },
+    {
+      "scenario_id": "B",
+      "direction": "sell",
+      "entry_zone": {
+        "low": 3551.58,
+        "high": 3561.27
+      },
+      "confirmation": {
+        "rule_id": "PULLBACK_FAIL_REJECT",
+        "timeframe": "M15",
+        "confirm_with_closed_bar_only": true,
+        "confirm_close_beyond_level": 3556.43,
+        "reclaim_level": 3556.43,
+        "must_touch_entry_zone_before_confirmation": true,
+        "zone_touch_method": "high_low_touch",
+        "max_closes_beyond_zone": 0,
+        "max_bars_after_zone_touch": 4,
+        "max_entry_distance_from_confirm": 4.85,
+        "max_distance": 4.85
+      },
+      "entry_execution": {
+        "expected_fill_price": 3556.43
+      },
+      "stop_loss": 3572.9,
+      "take_profits": [
+        3532.2,
+        3517.66,
+        3504.74
+      ],
+      "runtime": {
+        "scenario_id": "B",
+        "evidence_timeframe": "M15",
+        "entry_zone_touched": false,
+        "structure_stage": "SETUP_VALID",
+        "confirmation_bar_time_utc": "2026-12-30T17:00:00Z",
+        "confirmation_close": 3519.77,
+        "touch_bar_time_utc": null,
+        "breakout_bar_time_utc": null,
+        "retest_bar_time_utc": null,
+        "reclaim_bar_time_utc": null,
+        "evidence_bar_ids": [
+          "M15:2026-12-30T17:00:00Z"
+        ],
+        "state": "WAIT_ENTRY_ZONE",
+        "distance": 38.81,
+        "within_max_distance": false,
+        "max_distance": 4.85
+      }
+    },
+    {
+      "scenario_id": "C",
+      "direction": "sell",
+      "entry_zone": {
+        "low": 3497.47,
+        "high": 3504.74
+      },
+      "confirmation": {
+        "rule_id": "BREAKOUT_RETEST_FAIL",
+        "timeframe": "M15",
+        "confirm_with_closed_bar_only": true,
+        "breakout_level": 3497.47,
+        "close_beyond_level_required": true,
+        "min_break_distance_usd": 1.0,
+        "atr_multiplier": 0.2,
+        "retest_zone": {
+          "low": 3497.47,
+          "high": 3504.74
+        },
+        "must_close_back_level": 3497.47,
+        "max_retest_bars": 4,
+        "max_distance": 7.27
+      },
+      "entry_execution": {
+        "expected_fill_price": 3501.1
+      },
+      "stop_loss": 3511.2,
+      "take_profits": [
+        3490.2,
+        3479.3,
+        3453.85
+      ],
+      "runtime": {
+        "scenario_id": "C",
+        "evidence_timeframe": "M15",
+        "entry_zone_touched": false,
+        "structure_stage": "SETUP_VALID",
+        "confirmation_bar_time_utc": "2026-12-30T17:00:00Z",
+        "confirmation_close": 3519.77,
+        "touch_bar_time_utc": null,
+        "breakout_bar_time_utc": null,
+        "retest_bar_time_utc": null,
+        "reclaim_bar_time_utc": null,
+        "evidence_bar_ids": [
+          "M15:2026-12-30T17:00:00Z"
+        ],
+        "state": "WAIT_ENTRY_ZONE",
+        "distance": 16.52,
+        "within_max_distance": false,
+        "max_distance": 7.27
+      }
+    },
+    {
+      "scenario_id": "D",
+      "direction": "buy",
+      "entry_zone": {
+        "low": 3504.74,
+        "high": 3511.2
+      },
+      "confirmation": {
+        "rule_id": "SWEEP_AND_RECLAIM",
+        "timeframe": "M5",
+        "confirm_with_closed_bar_only": true,
+        "sweep_level": 3497.47,
+        "min_sweep_distance": 1.5,
+        "max_consecutive_closes_below_sweep": 1,
+        "reclaim_level": 3511.2,
+        "max_reclaim_bars": 3,
+        "max_distance": 6.46
+      },
+      "entry_execution": {
+        "expected_fill_price": 3507.97
+      },
+      "stop_loss": 3491.65,
+      "take_profits": [
+        3517.66,
+        3524.12,
+        3541.89
+      ],
+      "runtime": {
+        "scenario_id": "D",
+        "evidence_timeframe": "M5",
+        "entry_zone_touched": false,
+        "structure_stage": "SETUP_VALID",
+        "confirmation_bar_time_utc": "2026-12-30T17:00:00Z",
+        "confirmation_close": 3519.77,
+        "touch_bar_time_utc": null,
+        "breakout_bar_time_utc": null,
+        "retest_bar_time_utc": null,
+        "reclaim_bar_time_utc": null,
+        "evidence_bar_ids": [
+          "M5:2026-12-30T17:00:00Z"
+        ],
+        "state": "WAIT_ENTRY_ZONE",
+        "distance": 9.73,
+        "within_max_distance": false,
+        "max_distance": 6.46
+      }
+    },
+    {
+      "scenario_id": "E",
+      "direction": "buy",
+      "entry_zone": {
+        "low": 3532.2,
+        "high": 3541.89
+      },
+      "confirmation": {
+        "rule_id": "BREAKOUT_RETEST_FAIL",
+        "timeframe": "M15",
+        "confirm_with_closed_bar_only": true,
+        "breakout_level": 3541.89,
+        "close_beyond_level_required": true,
+        "min_break_distance_usd": 1.0,
+        "atr_multiplier": 0.2,
+        "retest_zone": {
+          "low": 3532.2,
+          "high": 3541.89
+        },
+        "must_close_back_level": 3541.89,
+        "max_retest_bars": 4,
+        "max_distance": 9.69
+      },
+      "entry_execution": {
+        "expected_fill_price": 3537.05
+      },
+      "stop_loss": 3524.12,
+      "take_profits": [
+        3556.43,
+        3570.96,
+        3590.34
+      ],
+      "runtime": {
+        "scenario_id": "E",
+        "evidence_timeframe": "M15",
+        "entry_zone_touched": true,
+        "structure_stage": "WAIT_CONFIRMATION",
+        "confirmation_bar_time_utc": "2026-12-30T17:00:00Z",
+        "confirmation_close": 3519.77,
+        "touch_bar_time_utc": "2026-12-30T16:15:00Z",
+        "breakout_bar_time_utc": "2026-12-30T15:30:00Z",
+        "retest_bar_time_utc": "2026-12-30T16:15:00Z",
+        "reclaim_bar_time_utc": null,
+        "evidence_bar_ids": [
+          "M15:2026-12-30T15:30:00Z",
+          "M15:2026-12-30T16:15:00Z",
+          "M15:2026-12-30T17:00:00Z"
+        ],
+        "state": "MISSED_ENTRY_DISTANCE",
+        "distance": 19.35,
+        "within_max_distance": false,
+        "max_distance": 9.69
+      }
+    }
+  ],
+  "public_packet": {
+    "retrieved_at_utc": null,
+    "coverage_detail": "external_macro_plus_mt5_anchor",
+    "quote": {
+      "instrument": "XAUUSD",
+      "source": "mt5_execution_anchor",
+      "mt5_mid": 3517.66,
+      "public_last_price": null,
+      "price_comparison_mode": "public_proxy_unavailable",
+      "absolute_discrepancy_gate_applied": false,
+      "source_urls": {}
+    },
+    "technical": {
+      "availability": "not_provided",
+      "reason_code": "PUBLIC_CONFLUENCE_NOT_REQUESTED",
+      "reason": "not_requested"
+    },
+    "macro": [
+      {
+        "fact": "17:03:36 UTC 取得：XAU/USD 现货页面快照 3517.59（页面时钟 12:00:29），日区间 3517.28 至 3572.71。较 MT5 17:03:16 UTC 预检中价 3517.34 高 0.25 美元，非同步差异，不代表实时基差。以正式读取的 MT5 报价为准。",
+        "urls": [
+          "https://www.investing.com/currencies/xau-usd"
+        ]
+      },
+      {
+        "fact": "17:03:32 UTC 取得：30 分钟、小时、5 小时、日线摘要均强烈偏空。16:28 GMT 指标表 RSI(14) 36.071、StochRSI(14) 66.670、MACD(12,26) -10.389、ADX(14) 33.556；早于现货快照，指标表周期未核实。",
+        "urls": [
+          "https://www.investing.com/currencies/xau-usd-technical"
+        ]
+      },
+      {
+        "fact": "17:03:41 UTC 核实，美联储将在 12 月 30 日美东时间 14:00（19:00 UTC）公布 12 月 8 至 9 日 FOMC 会议纪要。17:03:47 UTC 取得的路透早盘报道提到黄金触及逾一个月低点，市场关注纪要中的利率前景线索。",
+        "urls": [
+          "https://www.federalreserve.gov/newsevents/2026-december.htm",
+          "https://www.marketscreener.com/news/gold-hovers-near-more-than-one-month-low-ahead-of-fed-minutes-ce7959d8dc8df72d"
+        ]
+      }
+    ],
+    "unavailable_groups": [
+      "geopolitics",
+      "live_dxy_and_treasury_yields",
+      "oil_inflation",
+      "public_futures_technical_proxy",
+      "synchronous_spot_quote",
+      "verified_indicator_timeframe"
+    ],
+    "notes": [
+      "MT5 native exports are the price anchor; external facts are advisory only."
+    ],
+    "external_retrieved_at_utc": "2026-12-30T17:03:47Z"
+  }
+}
