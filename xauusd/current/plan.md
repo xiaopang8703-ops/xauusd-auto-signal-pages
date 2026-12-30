@@ -2,14 +2,14 @@
 
 This generator output is a candidate packet input only. The writer owns manifest, heartbeat, Validator output, READY, and bridge files.
 
-- plan_id: `xauusd-20261230-230531Z`
-- sequence_no: `202612302305`
-- created_at_utc: `2026-12-30T23:05:31Z`
-- valid_until_utc: `2026-12-30T23:20:31Z`
+- plan_id: `xauusd-20261230-231131Z`
+- sequence_no: `202612302310`
+- created_at_utc: `2026-12-30T23:11:31Z`
+- valid_until_utc: `2026-12-30T23:26:31Z`
 - action_mode: `alert_only`
 - validator_result: `accepted_for_alert_only`
 - selected_scenario_id: `E`
-- current_mid: `3523.32`
+- current_mid: `3523.64`
 - session: `unknown`
 
 ## Pre-Live Strategy Safety
@@ -32,7 +32,7 @@ This generator output is a candidate packet input only. The writer owns manifest
 
 ## Scenario Ranking
 
-- A: pullback_reject buy enabled=True total=0.587626
+- A: pullback_reject buy enabled=True total=0.587312
 - B: pullback_reject buy enabled=True total=0.525431
 - C: breakout_retest_fail buy enabled=True total=0.667666
 - D: sweep_and_reclaim sell enabled=True total=0.4425
@@ -49,9 +49,9 @@ This generator output is a candidate packet input only. The writer owns manifest
 
 ## Selected Trade Geometry
 
-- entry_zone: `3512.48 - 3517.3`
-- expected_fill_price: `3514.89`
-- stop_loss: `3522.12`
-- tp1/tp2/tp3: `3498.02 / 3494.4 / 3476.33`
+- entry_zone: `3512.8 - 3517.62`
+- expected_fill_price: `3515.21`
+- stop_loss: `3522.44`
+- tp1/tp2/tp3: `3498.34 / 3494.73 / 3476.65`
 
 MT5 must not parse this Markdown file as a trading instruction.
