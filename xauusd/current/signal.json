@@ -1,20 +1,12 @@
 {
-  "action_mode": "demo_trade",
-  "auto_trading_allowed": true,
+  "action_mode": "alert_only",
+  "auto_trading_allowed": false,
   "bar_evidence": {
     "bid_ask_source": "MT5",
     "source": "mt5_local_closed_bars",
     "timeframes": {
       "M15": {
         "closed_bars": [
-          {
-            "close": 3568.45,
-            "high": 3570.12,
-            "low": 3564.02,
-            "open": 3564.1,
-            "tick_volume": 5448,
-            "time_utc": "2026-12-31T06:00:00Z"
-          },
           {
             "close": 3566.02,
             "high": 3570.84,
@@ -70,44 +62,20 @@
             "open": 3563.97,
             "tick_volume": 4989,
             "time_utc": "2026-12-31T07:45:00Z"
+          },
+          {
+            "close": 3564.56,
+            "high": 3564.71,
+            "low": 3559.17,
+            "open": 3561.03,
+            "tick_volume": 4626,
+            "time_utc": "2026-12-31T08:00:00Z"
           }
         ],
-        "last_closed_bar_time_utc": "2026-12-31T07:45:00Z"
+        "last_closed_bar_time_utc": "2026-12-31T08:00:00Z"
       },
       "M5": {
         "closed_bars": [
-          {
-            "close": 3570.26,
-            "high": 3572.24,
-            "low": 3568.2,
-            "open": 3569.27,
-            "tick_volume": 1569,
-            "time_utc": "2026-12-31T06:50:00Z"
-          },
-          {
-            "close": 3571.05,
-            "high": 3571.64,
-            "low": 3569.57,
-            "open": 3570.4,
-            "tick_volume": 1561,
-            "time_utc": "2026-12-31T06:55:00Z"
-          },
-          {
-            "close": 3570.12,
-            "high": 3571.94,
-            "low": 3569.34,
-            "open": 3571.05,
-            "tick_volume": 1669,
-            "time_utc": "2026-12-31T07:00:00Z"
-          },
-          {
-            "close": 3570.01,
-            "high": 3573.74,
-            "low": 3569.7,
-            "open": 3570.13,
-            "tick_volume": 1554,
-            "time_utc": "2026-12-31T07:05:00Z"
-          },
           {
             "close": 3567.03,
             "high": 3571.4,
@@ -171,38 +139,69 @@
             "open": 3560.89,
             "tick_volume": 1664,
             "time_utc": "2026-12-31T07:45:00Z"
+          },
+          {
+            "close": 3561.52,
+            "high": 3562.29,
+            "low": 3559.17,
+            "open": 3561.03,
+            "tick_volume": 1429,
+            "time_utc": "2026-12-31T07:50:00Z"
+          },
+          {
+            "close": 3560.65,
+            "high": 3562.56,
+            "low": 3559.83,
+            "open": 3561.52,
+            "tick_volume": 1572,
+            "time_utc": "2026-12-31T07:55:00Z"
+          },
+          {
+            "close": 3564.56,
+            "high": 3564.71,
+            "low": 3559.8,
+            "open": 3560.85,
+            "tick_volume": 1625,
+            "time_utc": "2026-12-31T08:00:00Z"
+          },
+          {
+            "close": 3561.19,
+            "high": 3564.83,
+            "low": 3560.26,
+            "open": 3564.56,
+            "tick_volume": 1883,
+            "time_utc": "2026-12-31T08:05:00Z"
           }
         ],
-        "last_closed_bar_time_utc": "2026-12-31T07:45:00Z"
+        "last_closed_bar_time_utc": "2026-12-31T08:05:00Z"
       }
     },
     "used_for_confirmation": true
   },
-  "broker_server_time_snapshot": "2026-12-31T07:49:23Z",
+  "broker_server_time_snapshot": "2026-12-31T08:05:38Z",
   "confirmation_evidence": [
     {
       "breakout_bar_time_utc": null,
-      "confirmation_bar_time_utc": "2026-12-31T07:45:00Z",
-      "confirmation_close": 3561.03,
+      "confirmation_bar_time_utc": "2026-12-31T08:00:00Z",
+      "confirmation_close": 3564.56,
       "entry_zone_touched": true,
       "evidence_bar_ids": [
-        "M15:2026-12-31T07:30:00Z",
-        "M15:2026-12-31T07:45:00Z"
+        "M15:2026-12-31T08:00:00Z"
       ],
       "evidence_timeframe": "M15",
       "reclaim_bar_time_utc": null,
       "retest_bar_time_utc": null,
       "scenario_id": "A",
       "structure_stage": "CONFIRMED",
-      "touch_bar_time_utc": "2026-12-31T07:30:00Z"
+      "touch_bar_time_utc": "2026-12-31T08:00:00Z"
     },
     {
       "breakout_bar_time_utc": null,
-      "confirmation_bar_time_utc": "2026-12-31T07:45:00Z",
-      "confirmation_close": 3561.03,
+      "confirmation_bar_time_utc": "2026-12-31T08:00:00Z",
+      "confirmation_close": 3564.56,
       "entry_zone_touched": false,
       "evidence_bar_ids": [
-        "M15:2026-12-31T07:45:00Z"
+        "M15:2026-12-31T08:00:00Z"
       ],
       "evidence_timeframe": "M15",
       "reclaim_bar_time_utc": null,
@@ -213,26 +212,27 @@
     },
     {
       "breakout_bar_time_utc": null,
-      "confirmation_bar_time_utc": "2026-12-31T07:45:00Z",
-      "confirmation_close": 3561.03,
-      "entry_zone_touched": false,
+      "confirmation_bar_time_utc": "2026-12-31T08:00:00Z",
+      "confirmation_close": 3564.56,
+      "entry_zone_touched": true,
       "evidence_bar_ids": [
-        "M15:2026-12-31T07:45:00Z"
+        "M15:2026-12-31T07:15:00Z",
+        "M15:2026-12-31T08:00:00Z"
       ],
       "evidence_timeframe": "M15",
       "reclaim_bar_time_utc": null,
       "retest_bar_time_utc": null,
       "scenario_id": "C",
-      "structure_stage": "SETUP_VALID",
-      "touch_bar_time_utc": null
+      "structure_stage": "WAIT_CONFIRMATION",
+      "touch_bar_time_utc": "2026-12-31T07:15:00Z"
     },
     {
       "breakout_bar_time_utc": null,
-      "confirmation_bar_time_utc": "2026-12-31T07:45:00Z",
-      "confirmation_close": 3561.03,
+      "confirmation_bar_time_utc": "2026-12-31T08:05:00Z",
+      "confirmation_close": 3561.19,
       "entry_zone_touched": false,
       "evidence_bar_ids": [
-        "M5:2026-12-31T07:45:00Z"
+        "M5:2026-12-31T08:05:00Z"
       ],
       "evidence_timeframe": "M5",
       "reclaim_bar_time_utc": null,
@@ -243,11 +243,11 @@
     },
     {
       "breakout_bar_time_utc": null,
-      "confirmation_bar_time_utc": "2026-12-31T07:45:00Z",
-      "confirmation_close": 3561.03,
+      "confirmation_bar_time_utc": "2026-12-31T08:00:00Z",
+      "confirmation_close": 3564.56,
       "entry_zone_touched": false,
       "evidence_bar_ids": [
-        "M15:2026-12-31T07:45:00Z"
+        "M15:2026-12-31T08:00:00Z"
       ],
       "evidence_timeframe": "M15",
       "reclaim_bar_time_utc": null,
@@ -257,7 +257,7 @@
       "touch_bar_time_utc": null
     }
   ],
-  "created_at_utc": "2026-12-31T07:49:23Z",
+  "created_at_utc": "2026-12-31T08:05:38Z",
   "daily_session_definition": {
     "broker_timezone": "Etc/GMT-3",
     "dst_adjusted": true,
@@ -304,12 +304,12 @@
   },
   "market_snapshot": {
     "atr_baseline_source": "direct",
-    "atr_h1_14": 14.505714,
-    "atr_m15_20": 7.879,
-    "atr_m15_20_baseline": 7.879,
-    "current_ask": 3561.32,
-    "current_bid": 3561.23,
-    "current_mid": 3561.28,
+    "atr_h1_14": 13.758571,
+    "atr_m15_20": 6.9555,
+    "atr_m15_20_baseline": 6.9555,
+    "current_ask": 3562.03,
+    "current_bid": 3561.94,
+    "current_mid": 3561.99,
     "daily_high": 3579.61,
     "daily_low": 3509.11,
     "daily_open": 3521.29,
@@ -322,9 +322,9 @@
     "s1": 3499.01,
     "s2": 3476.6,
     "s3": 3439.68,
-    "session": "london_open",
-    "session_quality_score": 0.85,
-    "snapshot_time_utc": "2026-12-31T07:49:23Z",
+    "session": "london",
+    "session_quality_score": 0.8,
+    "snapshot_time_utc": "2026-12-31T08:05:38Z",
     "symbol": "XAUUSD"
   },
   "news_filter_status": {
@@ -339,7 +339,7 @@
     },
     "news_blackout_enabled": true
   },
-  "plan_id": "xauusd-20261231-074923Z",
+  "plan_id": "xauusd-20261231-080538Z",
   "post_tp1_management": {
     "enabled": true,
     "move_remaining_sl_to": "entry",
@@ -357,8 +357,8 @@
       "validator_recomputes_scores_from_emitted_public_confluence_status",
       "package4_execution_anchor_and_order_gates_remain_required",
       "abcde_geometry_level_map_source=mt5_intraday_adaptive_level_map",
-      "abcde_geometry_primary_direction=sell",
-      "abcde_geometry_snapshot_direction=sell",
+      "abcde_geometry_primary_direction=buy",
+      "abcde_geometry_snapshot_direction=buy",
       "mt5_intraday_adaptive_level_map_used_for_abcde_geometry"
     ],
     "overextension_risk": "none",
@@ -401,14 +401,14 @@
     "max_allowed_deviation_usd": 5.0,
     "max_allowed_spread": 3.0,
     "mid_deviation_usd": 0.0,
-    "mt5_ask": 3561.32,
-    "mt5_bid": 3561.23,
-    "mt5_mid": 3561.28,
+    "mt5_ask": 3562.03,
+    "mt5_bid": 3561.94,
+    "mt5_mid": 3561.99,
     "mt5_symbol": "XAUUSD",
     "mt5_tick_age_seconds": 1,
-    "public_ask": 3561.32,
-    "public_bid": 3561.23,
-    "public_mid": 3561.28,
+    "public_ask": 3562.03,
+    "public_bid": 3561.94,
+    "public_mid": 3561.99,
     "public_quote_age_seconds": 30,
     "public_source": "MT5",
     "spread_at_generation": 0.09,
@@ -456,59 +456,59 @@
         "distance_score": 0.2,
         "id": "A",
         "news_alignment_score": 0.09,
-        "rr_score": 0.133862,
-        "spread_atr_score": 0.085,
+        "rr_score": 0.009399,
+        "spread_atr_score": 0.08,
         "structure_score": 0.25,
-        "total": 0.758862
+        "total": 0.629399
       },
       {
         "distance_score": 0.2,
         "id": "B",
         "news_alignment_score": 0.09,
-        "rr_score": 0.238921,
-        "spread_atr_score": 0.085,
+        "rr_score": 0.060841,
+        "spread_atr_score": 0.08,
         "structure_score": 0.1375,
-        "total": 0.751421
+        "total": 0.568341
       },
       {
-        "distance_score": 0.100141,
+        "distance_score": 0.099856,
         "id": "C",
         "news_alignment_score": 0.09,
-        "rr_score": 0.16196,
-        "spread_atr_score": 0.085,
-        "structure_score": 0.1375,
-        "total": 0.574601
+        "rr_score": 0.3,
+        "spread_atr_score": 0.08,
+        "structure_score": 0.2125,
+        "total": 0.782356
       },
       {
-        "distance_score": 0.099842,
+        "distance_score": 0.1,
         "id": "D",
         "news_alignment_score": 0.09,
-        "rr_score": 0.003089,
-        "spread_atr_score": 0.085,
+        "rr_score": 0.0,
+        "spread_atr_score": 0.08,
         "structure_score": 0.1375,
-        "total": 0.415431
+        "total": 0.4075
       },
       {
         "distance_score": 0.1,
         "id": "E",
         "news_alignment_score": 0.09,
-        "rr_score": 0.262612,
-        "spread_atr_score": 0.085,
+        "rr_score": 0.3,
+        "spread_atr_score": 0.08,
         "structure_score": 0.1375,
-        "total": 0.675112
+        "total": 0.7075
       }
     ],
-    "score_gap": 0.007441,
-    "selected_scenario_id": "A",
-    "selection_policy": "soft_pending_ab_runtime_arbitration",
-    "selection_reason": "soft_pending_ab_trend_only_selected_by_hourly_runner",
+    "score_gap": 0.074856,
+    "selected_scenario_id": "E",
+    "selection_policy": "runtime_handoff_arbitration",
+    "selection_reason": "SCENARIO_SCORE_WINNER",
     "suppressed_scenarios": []
   },
   "scenarios": [
     {
-      "action_mode": "demo_trade",
-      "auto_trading_allowed": true,
-      "direction": "sell",
+      "action_mode": "alert_only",
+      "auto_trading_allowed": false,
+      "direction": "buy",
       "enabled": true,
       "id": "A",
       "priority": 1,
@@ -516,9 +516,9 @@
       "type": "pullback_reject"
     },
     {
-      "action_mode": "draw_only",
+      "action_mode": "alert_only",
       "auto_trading_allowed": false,
-      "direction": "sell",
+      "direction": "buy",
       "enabled": true,
       "id": "B",
       "priority": 2,
@@ -526,9 +526,9 @@
       "type": "pullback_reject"
     },
     {
-      "action_mode": "draw_only",
+      "action_mode": "alert_only",
       "auto_trading_allowed": false,
-      "direction": "sell",
+      "direction": "buy",
       "enabled": true,
       "id": "C",
       "priority": 3,
@@ -536,9 +536,9 @@
       "type": "breakout_retest_fail"
     },
     {
-      "action_mode": "draw_only",
+      "action_mode": "alert_only",
       "auto_trading_allowed": false,
-      "direction": "buy",
+      "direction": "sell",
       "enabled": true,
       "id": "D",
       "priority": 4,
@@ -546,9 +546,9 @@
       "type": "sweep_and_reclaim"
     },
     {
-      "action_mode": "draw_only",
+      "action_mode": "alert_only",
       "auto_trading_allowed": false,
-      "direction": "buy",
+      "direction": "sell",
       "enabled": true,
       "id": "E",
       "priority": 5,
@@ -558,13 +558,13 @@
   ],
   "schema_min_ea_version": "0.3.0",
   "schema_version": "1.2",
-  "sequence_no": 202612310745,
+  "sequence_no": 202612310805,
   "session_filter_status": {
     "dst_transition_risk": false,
     "market_open_confirmed": true,
     "session_action": "allow",
-    "session_id": "london_open",
-    "session_quality_score": 0.85,
+    "session_id": "london",
+    "session_quality_score": 0.8,
     "weekend_or_rollover_risk": false
   },
   "source_snapshot": {
@@ -574,278 +574,278 @@
     "public_quote_age_seconds": 30,
     "quote_source": "MT5",
     "source_errors": [],
-    "source_snapshot_id": "mt5-src-20261231-074923Z",
+    "source_snapshot_id": "mt5-src-20261231-080538Z",
     "technical_source": "MT5_LOCAL_BARS"
   },
   "symbol": "XAUUSD",
   "trade_scenarios": [
     {
       "confirmation": {
-        "confirm_close_beyond_level": 3570.46,
+        "confirm_close_beyond_level": 3563.03,
         "confirm_with_closed_bar_only": true,
         "max_bars_after_zone_touch": 4,
         "max_closes_beyond_zone": 0,
-        "max_distance": 3.94,
-        "max_entry_distance_from_confirm": 3.94,
+        "max_distance": 3.0,
+        "max_entry_distance_from_confirm": 3.0,
         "must_touch_entry_zone_before_confirmation": true,
-        "reclaim_level": 3570.46,
+        "reclaim_level": 3563.03,
         "rule_id": "PULLBACK_FAIL_REJECT",
         "timeframe": "M15",
         "zone_touch_method": "high_low_touch"
       },
-      "direction": "sell",
+      "direction": "buy",
       "entry_execution": {
-        "expected_fill_price": 3570.46,
-        "expected_fill_price_side": "bid",
+        "expected_fill_price": 3563.03,
+        "expected_fill_price_side": "ask",
         "mode": "market_after_confirmation",
         "order_type": "market"
       },
       "entry_zone": {
-        "high": 3574.4,
-        "low": 3566.52
+        "high": 3565.47,
+        "low": 3560.6
       },
       "id": "A",
       "orders": [
         {
           "leg": "tp1",
           "lot": 0.01,
-          "stop_loss": 3584.86,
-          "take_profit": 3553.92
+          "stop_loss": 3548.47,
+          "take_profit": 3571.73
         },
         {
           "leg": "tp2",
           "lot": 0.01,
-          "stop_loss": 3584.86,
-          "take_profit": 3547.61
+          "stop_loss": 3548.47,
+          "take_profit": 3578.68
         },
         {
           "leg": "tp3",
           "lot": 0.01,
-          "stop_loss": 3584.86,
-          "take_profit": 3540.52
+          "stop_loss": 3548.47,
+          "take_profit": 3592.58
         }
       ],
       "scoring_inputs": {
-        "expected_fill_price": 3570.46,
-        "expected_fill_price_side": "bid",
-        "max_distance": 3.94,
-        "reference_level": 3570.46
+        "expected_fill_price": 3563.03,
+        "expected_fill_price_side": "ask",
+        "max_distance": 3.0,
+        "reference_level": 3563.03
       }
     },
     {
       "confirmation": {
-        "confirm_close_beyond_level": 3599.11,
+        "confirm_close_beyond_level": 3552.25,
         "confirm_with_closed_bar_only": true,
         "max_bars_after_zone_touch": 4,
         "max_closes_beyond_zone": 0,
-        "max_distance": 4.73,
-        "max_entry_distance_from_confirm": 4.73,
+        "max_distance": 3.0,
+        "max_entry_distance_from_confirm": 3.0,
         "must_touch_entry_zone_before_confirmation": true,
-        "reclaim_level": 3599.11,
+        "reclaim_level": 3552.25,
         "rule_id": "PULLBACK_FAIL_REJECT",
         "timeframe": "M15",
         "zone_touch_method": "high_low_touch"
       },
-      "direction": "sell",
+      "direction": "buy",
       "entry_execution": {
-        "expected_fill_price": 3599.11,
-        "expected_fill_price_side": "bid",
+        "expected_fill_price": 3552.25,
+        "expected_fill_price_side": "ask",
         "mode": "market_after_confirmation",
         "order_type": "market"
       },
       "entry_zone": {
-        "high": 3603.84,
-        "low": 3594.38
+        "high": 3555.03,
+        "low": 3549.47
       },
       "id": "B",
       "orders": [
         {
           "leg": "tp1",
           "lot": 0.01,
-          "stop_loss": 3615.19,
-          "take_profit": 3575.46
+          "stop_loss": 3540.12,
+          "take_profit": 3560.6
         },
         {
           "leg": "tp2",
           "lot": 0.01,
-          "stop_loss": 3615.19,
-          "take_profit": 3561.28
+          "stop_loss": 3540.12,
+          "take_profit": 3571.73
         },
         {
           "leg": "tp3",
           "lot": 0.01,
-          "stop_loss": 3615.19,
-          "take_profit": 3548.67
+          "stop_loss": 3540.12,
+          "take_profit": 3578.68
         }
       ],
       "scoring_inputs": {
-        "expected_fill_price": 3599.11,
-        "expected_fill_price_side": "bid",
-        "max_distance": 4.73,
-        "reference_level": 3599.11
+        "expected_fill_price": 3552.25,
+        "expected_fill_price_side": "ask",
+        "max_distance": 3.0,
+        "reference_level": 3552.25
       }
     },
     {
       "confirmation": {
         "atr_multiplier": 0.2,
-        "breakout_level": 3541.58,
+        "breakout_level": 3578.68,
         "close_beyond_level_required": true,
         "confirm_with_closed_bar_only": true,
-        "max_distance": 7.09,
+        "max_distance": 6.95,
         "max_retest_bars": 4,
         "min_break_distance_usd": 1.0,
-        "must_close_back_level": 3541.58,
+        "must_close_back_level": 3578.68,
         "retest_zone": {
-          "high": 3548.67,
-          "low": 3541.58
+          "high": 3578.68,
+          "low": 3571.73
         },
         "rule_id": "BREAKOUT_RETEST_FAIL",
         "timeframe": "M15"
       },
-      "direction": "sell",
+      "direction": "buy",
       "entry_execution": {
-        "expected_fill_price": 3545.12,
-        "expected_fill_price_side": "bid",
+        "expected_fill_price": 3575.2,
+        "expected_fill_price_side": "ask",
         "mode": "market_after_confirmation",
         "order_type": "market"
       },
       "entry_zone": {
-        "high": 3548.67,
-        "low": 3541.58
+        "high": 3578.68,
+        "low": 3571.73
       },
       "id": "C",
       "orders": [
         {
           "leg": "tp1",
           "lot": 0.01,
-          "stop_loss": 3554.98,
-          "take_profit": 3534.49
+          "stop_loss": 3565.47,
+          "take_profit": 3592.58
         },
         {
           "leg": "tp2",
           "lot": 0.01,
-          "stop_loss": 3554.98,
-          "take_profit": 3523.85
+          "stop_loss": 3565.47,
+          "take_profit": 3609.95
         },
         {
           "leg": "tp3",
           "lot": 0.01,
-          "stop_loss": 3554.98,
-          "take_profit": 3499.04
+          "stop_loss": 3565.47,
+          "take_profit": 3627.33
         }
       ],
       "scoring_inputs": {
-        "expected_fill_price": 3545.12,
-        "expected_fill_price_side": "bid",
-        "max_distance": 7.09,
-        "reference_level": 3541.58
+        "expected_fill_price": 3575.2,
+        "expected_fill_price_side": "ask",
+        "max_distance": 6.95,
+        "reference_level": 3578.68
       }
     },
     {
       "confirmation": {
         "confirm_with_closed_bar_only": true,
         "max_consecutive_closes_below_sweep": 1,
-        "max_distance": 6.31,
+        "max_distance": 4.0,
         "max_reclaim_bars": 3,
         "min_sweep_distance": 1.5,
-        "reclaim_level": 3554.98,
+        "reclaim_level": 3571.73,
         "rule_id": "SWEEP_AND_RECLAIM",
-        "sweep_level": 3541.58,
+        "sweep_level": 3578.68,
         "timeframe": "M5"
       },
-      "direction": "buy",
+      "direction": "sell",
       "entry_execution": {
-        "expected_fill_price": 3551.82,
-        "expected_fill_price_side": "ask",
+        "expected_fill_price": 3569.73,
+        "expected_fill_price_side": "bid",
         "mode": "market_after_confirmation",
         "order_type": "market"
       },
       "entry_zone": {
-        "high": 3554.98,
-        "low": 3548.67
+        "high": 3571.73,
+        "low": 3567.73
       },
       "id": "D",
       "orders": [
         {
           "leg": "tp1",
           "lot": 0.01,
-          "stop_loss": 3535.91,
-          "take_profit": 3561.28
+          "stop_loss": 3589.1,
+          "take_profit": 3565.47
         },
         {
           "leg": "tp2",
           "lot": 0.01,
-          "stop_loss": 3535.91,
-          "take_profit": 3567.58
+          "stop_loss": 3589.1,
+          "take_profit": 3560.6
         },
         {
           "leg": "tp3",
           "lot": 0.01,
-          "stop_loss": 3535.91,
-          "take_profit": 3584.92
+          "stop_loss": 3589.1,
+          "take_profit": 3555.03
         }
       ],
       "scoring_inputs": {
-        "expected_fill_price": 3551.82,
-        "expected_fill_price_side": "ask",
-        "max_distance": 6.31,
-        "reference_level": 3554.98
+        "expected_fill_price": 3569.73,
+        "expected_fill_price_side": "bid",
+        "max_distance": 4.0,
+        "reference_level": 3571.73
       }
     },
     {
       "confirmation": {
         "atr_multiplier": 0.2,
-        "breakout_level": 3584.92,
+        "breakout_level": 3541.12,
         "close_beyond_level_required": true,
         "confirm_with_closed_bar_only": true,
-        "max_distance": 9.46,
+        "max_distance": 5.56,
         "max_retest_bars": 4,
         "min_break_distance_usd": 1.0,
-        "must_close_back_level": 3584.92,
+        "must_close_back_level": 3549.47,
         "retest_zone": {
-          "high": 3584.92,
-          "low": 3575.46
+          "high": 3555.03,
+          "low": 3549.47
         },
         "rule_id": "BREAKOUT_RETEST_FAIL",
         "timeframe": "M15"
       },
-      "direction": "buy",
+      "direction": "sell",
       "entry_execution": {
-        "expected_fill_price": 3580.19,
-        "expected_fill_price_side": "ask",
+        "expected_fill_price": 3552.25,
+        "expected_fill_price_side": "bid",
         "mode": "market_after_confirmation",
         "order_type": "market"
       },
       "entry_zone": {
-        "high": 3584.92,
-        "low": 3575.46
+        "high": 3555.03,
+        "low": 3549.47
       },
       "id": "E",
       "orders": [
         {
           "leg": "tp1",
           "lot": 0.01,
-          "stop_loss": 3567.58,
-          "take_profit": 3599.11
+          "stop_loss": 3560.6,
+          "take_profit": 3532.77
         },
         {
           "leg": "tp2",
           "lot": 0.01,
-          "stop_loss": 3567.58,
-          "take_profit": 3613.3
+          "stop_loss": 3560.6,
+          "take_profit": 3528.6
         },
         {
           "leg": "tp3",
           "lot": 0.01,
-          "stop_loss": 3567.58,
-          "take_profit": 3632.22
+          "stop_loss": 3560.6,
+          "take_profit": 3507.72
         }
       ],
       "scoring_inputs": {
-        "expected_fill_price": 3580.19,
-        "expected_fill_price_side": "ask",
-        "max_distance": 9.46,
-        "reference_level": 3584.92
+        "expected_fill_price": 3552.25,
+        "expected_fill_price_side": "bid",
+        "max_distance": 5.56,
+        "reference_level": 3549.47
       }
     }
   ],
@@ -853,10 +853,10 @@
     "heartbeat_required": true,
     "manifest_required": true,
     "max_transport_latency_seconds": 30,
-    "write_completed_at_utc": "2026-12-31T07:49:23Z",
+    "write_completed_at_utc": "2026-12-31T08:05:38Z",
     "writer_host": "fixture-generator"
   },
-  "valid_until_utc": "2026-12-31T08:09:23Z",
-  "validator_result": "accepted_for_demo_trade",
+  "valid_until_utc": "2026-12-31T08:20:38Z",
+  "validator_result": "accepted_for_alert_only",
   "validator_version": "xau-validator-0.1.0"
 }
